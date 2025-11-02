@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Lời chào</title>
+</head>
+<body>
+<h1 th:text="'Xin chào, ' + ${name} + ' 👋'">Xin chào</h1>
+<a th:href="@{/form}">Nhập lại</a>
+</body>
+</html>
